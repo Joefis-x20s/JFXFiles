@@ -1,7 +1,7 @@
 from jfxwebsocket import *
 import time
 
-print("Hotswap Demo")
+print("Clock Demo")
 # Needed OBS Plugins:
 # (Move) - https://obsproject.com/forum/resources/move.913/
 
