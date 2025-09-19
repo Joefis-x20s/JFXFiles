@@ -1,0 +1,3307 @@
+{
+    "current_scene": "Render",
+    "current_program_scene": "Render",
+    "scene_order": [
+        {
+            "name": "Face1"
+        },
+        {
+            "name": "Face2"
+        },
+        {
+            "name": "Face3"
+        },
+        {
+            "name": "Face4"
+        },
+        {
+            "name": "Face5"
+        },
+        {
+            "name": "Face6"
+        },
+        {
+            "name": "Render"
+        }
+    ],
+    "name": "Demo 3D",
+    "groups": [],
+    "quick_transitions": [
+        {
+            "name": "Cut",
+            "duration": 300,
+            "hotkeys": [],
+            "id": 4,
+            "fade_to_black": false
+        },
+        {
+            "name": "Fade",
+            "duration": 300,
+            "hotkeys": [],
+            "id": 5,
+            "fade_to_black": false
+        },
+        {
+            "name": "Fade",
+            "duration": 300,
+            "hotkeys": [],
+            "id": 6,
+            "fade_to_black": true
+        }
+    ],
+    "transitions": [],
+    "saved_projectors": [],
+    "canvases": [],
+    "current_transition": "Fade",
+    "transition_duration": 300,
+    "preview_locked": false,
+    "scaling_enabled": false,
+    "scaling_level": 4,
+    "scaling_off_x": 0.0,
+    "scaling_off_y": 0.0,
+    "virtual-camera": {
+        "type2": 3
+    },
+    "modules": {
+        "source-dock": {
+            "docks": [],
+            "windows": [],
+            "corner_tl": false,
+            "corner_tr": false,
+            "corner_br": false,
+            "corner_bl": false
+        },
+        "encoder_preview": {
+            "run_in_background": false,
+            "window_geometry": "AdnQywADAAAAAAAAAAAAAAAABBIAAAK8AAAAAAAAAAAAAAQSAAACvAAAAAAAAAAACgAAAAAAAAAAAAAABBIAAAK8"
+        },
+        "roi": {
+            "enabled": false,
+            "scenes": {},
+            "opacity": 50,
+            "window_geometry": "AdnQywADAAAAAAAAAAAAAAAABjAAAAOgAAAAAAAAAAAAAAYwAAADoAAAAAAAAAAACgAAAAAAAAAAAAAABjAAAAOg",
+            "enumerate_all_encoders": false,
+            "ignore_recording_encoder": false
+        },
+        "scripts-tool": [],
+        "output-timer": {
+            "streamTimerHours": 0,
+            "streamTimerMinutes": 0,
+            "streamTimerSeconds": 30,
+            "recordTimerHours": 0,
+            "recordTimerMinutes": 0,
+            "recordTimerSeconds": 30,
+            "autoStartStreamTimer": false,
+            "autoStartRecordTimer": false,
+            "pauseRecordTimer": true
+        },
+        "auto-scene-switcher": {
+            "interval": 300,
+            "non_matching_scene": "",
+            "switch_if_not_matching": false,
+            "active": false,
+            "switches": []
+        },
+        "captions": {
+            "source": "",
+            "enabled": false,
+            "lang_id": 2057,
+            "provider": "mssapi"
+        },
+        "downstream_keyers_channel": 7,
+        "downstream_keyers": [
+            {
+                "name": "DSK 1",
+                "transition": "",
+                "transition_duration": 300,
+                "show_transition": "",
+                "show_transition_duration": 300,
+                "hide_transition": "",
+                "hide_transition_duration": 300,
+                "hide_after": 8,
+                "tie": false,
+                "scenes": [],
+                "scene": "",
+                "null_hotkey": [],
+                "enable_tie_hotkey": [],
+                "disable_tie_hotkey": [],
+                "exclude_scenes": []
+            }
+        ],
+        "advanced-scene-switcher": {
+            "sceneGroups": [],
+            "macros": [],
+            "macroSettings": {
+                "highlightExecuted": false,
+                "highlightConditions": false,
+                "highlightActions": false,
+                "newMacroCheckInParallel": false,
+                "newMacroRegisterHotkey": false,
+                "newMacroUseShortCircuitEvaluation": false,
+                "saveSettingsOnMacroChange": true
+            },
+            "variables": [],
+            "switches": [],
+            "ignoreWindows": [],
+            "screenRegion": [],
+            "pauseEntries": [],
+            "sceneRoundTrip": [],
+            "sceneTransitions": [],
+            "defaultTransitions": [],
+            "defTransitionDelay": 0,
+            "ignoreIdleWindows": [],
+            "idleTargetType": 0,
+            "idleSceneName": "",
+            "idleTransitionName": "",
+            "idleEnable": false,
+            "idleTime": 60,
+            "executableSwitches": [],
+            "randomSwitches": [],
+            "fileSwitches": [],
+            "readEnabled": false,
+            "readPath": "",
+            "writeEnabled": false,
+            "writePath": "",
+            "mediaSwitches": [],
+            "timeSwitches": [],
+            "audioSwitches": [],
+            "audioFallbackTargetType": 0,
+            "audioFallbackScene": "",
+            "audioFallbackTransition": "",
+            "audioFallbackEnable": false,
+            "audioFallbackDuration": {
+                "value": {
+                    "value": 0.0,
+                    "type": 0
+                },
+                "unit": 0,
+                "version": 1
+            },
+            "videoSwitches": [],
+            "interval": 300,
+            "non_matching_scene": "",
+            "switch_if_not_matching": 0,
+            "noMatchDelay": {
+                "value": {
+                    "value": 0.0,
+                    "type": 0
+                },
+                "unit": 0,
+                "version": 1
+            },
+            "cooldown": {
+                "value": {
+                    "value": 0.0,
+                    "type": 0
+                },
+                "unit": 0,
+                "version": 1
+            },
+            "enableCooldown": false,
+            "active": true,
+            "startup_behavior": 0,
+            "autoStartEvent": 0,
+            "logLevel": 0,
+            "logLevelVersion": 1,
+            "showSystemTrayNotifications": false,
+            "disableHints": false,
+            "disableFilterComboboxFilter": false,
+            "disableMacroWidgetCache": false,
+            "warnPluginLoadFailure": true,
+            "hideLegacyTabs": true,
+            "priority0": 10,
+            "priority1": 0,
+            "priority2": 2,
+            "priority3": 8,
+            "priority4": 6,
+            "priority5": 9,
+            "priority6": 7,
+            "priority7": 4,
+            "priority8": 1,
+            "priority9": 5,
+            "priority10": 3,
+            "threadPriority": 3,
+            "transitionOverrideOverride": false,
+            "adjustActiveTransitionType": true,
+            "lastImportPath": "",
+            "startHotkey": [],
+            "stopHotkey": [],
+            "toggleHotkey": [],
+            "newMacroHotkey": [
+                {
+                    "control": true,
+                    "key": "OBS_KEY_N"
+                }
+            ],
+            "upMacroSegmentHotkey": [],
+            "downMacroSegmentHotkey": [],
+            "removeMacroSegmentHotkey": [],
+            "tabWidgetOrder": [
+                {
+                    "generalTab": 0
+                },
+                {
+                    "macroTab": 1
+                },
+                {
+                    "windowTitleTab": 2
+                },
+                {
+                    "executableTab": 3
+                },
+                {
+                    "screenRegionTab": 4
+                },
+                {
+                    "mediaTab": 5
+                },
+                {
+                    "fileTab": 6
+                },
+                {
+                    "randomTab": 7
+                },
+                {
+                    "timeTab": 8
+                },
+                {
+                    "idleTab": 9
+                },
+                {
+                    "sceneSequenceTab": 10
+                },
+                {
+                    "audioTab": 11
+                },
+                {
+                    "videoTab": 12
+                },
+                {
+                    "sceneGroupTab": 13
+                },
+                {
+                    "transitionsTab": 14
+                },
+                {
+                    "pauseTab": 15
+                },
+                {
+                    "websocketConnectionTab": 16
+                },
+                {
+                    "mqttConnectionTab": 17
+                },
+                {
+                    "twitchConnectionTab": 18
+                },
+                {
+                    "variableTab": 19
+                },
+                {
+                    "actionQueueTab": 20
+                }
+            ],
+            "saveWindowGeo": false,
+            "windowPosX": 0,
+            "windowPosY": 0,
+            "windowWidth": 0,
+            "windowHeight": 0,
+            "macroListMacroEditSplitterPosition": [],
+            "version": "93703c80bcba1e9bd59ec33991b9e079b1eb9727",
+            "websocketConnections": [],
+            "mqttConnections": [],
+            "twitchConnections": [],
+            "actionQueues": []
+        }
+    },
+    "version": 2,
+    "sources": [
+        {
+            "prev_ver": 536870912,
+            "name": "Back",
+            "uuid": "10b6f323-b2c5-478b-bd2b-39099eee77b1",
+            "id": "color_source",
+            "versioned_id": "color_source_v3",
+            "settings": {
+                "color": 4280558628
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {},
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Blue Source",
+            "uuid": "6101ff77-3dc7-412c-a471-e09f3eba1c95",
+            "id": "color_source",
+            "versioned_id": "color_source_v3",
+            "settings": {
+                "color": 4291887104
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {},
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "CameraRender",
+            "uuid": "dd4476e5-90f3-41c9-892b-d66b1a1438e8",
+            "id": "text_gdiplus",
+            "versioned_id": "text_gdiplus_v3",
+            "settings": {
+                "text": "",
+                "font": {
+                    "face": "Arial",
+                    "style": "Regular",
+                    "size": 24,
+                    "flags": 0
+                }
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "Cube reset": [],
+                "Cube reset Hold": [],
+                "Cube face1": [],
+                "Cube face1 Hold": [],
+                "Cube face2": [],
+                "Cube face2 Hold": [],
+                "Cube face3": [],
+                "Cube face3 Hold": [],
+                "Cube face4": [],
+                "Cube face4 Hold": [],
+                "Cube face5": [],
+                "Cube face5 Hold": [],
+                "Cube face6": [],
+                "Cube face6 Hold": [],
+                "Art reset": [],
+                "Art reset Hold": [],
+                "Art left": [],
+                "Art left Hold": [],
+                "Art right": [],
+                "Art right Hold": [],
+                "Art face1": [],
+                "Art face1 Hold": [],
+                "Art back": [],
+                "Art back Hold": [],
+                "Art backtofront 1.1": [],
+                "Art backtofront 1.1 Hold": [],
+                "Art backtofront 1.2": [],
+                "Art backtofront 1.2 Hold": [],
+                "Art backtofront 1.3": [],
+                "Art backtofront 1.3 Hold": [],
+                "Art backtofront 1.4": [],
+                "Art backtofront 1.4 Hold": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {},
+            "filters": [
+                {
+                    "prev_ver": 536870912,
+                    "name": "CameraSettings",
+                    "uuid": "53d20c47-e4be-4db2-b09f-7697d27767ca",
+                    "id": "3d_effect_filter",
+                    "versioned_id": "3d_effect_filter",
+                    "settings": {
+                        "rot_x": 0.0,
+                        "rot_y": 0.0,
+                        "rot_z": 0.0,
+                        "pos_x": 2.0,
+                        "pos_y": 61.0,
+                        "pos_z": 898.0,
+                        "fov": 34.99,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "---------------------------------",
+                    "uuid": "4fe753ad-e700-4768-a3de-ff856ae23755",
+                    "id": "crop_filter",
+                    "versioned_id": "crop_filter",
+                    "settings": {},
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Cube reset",
+                    "uuid": "9b6dca81-8417-4483-b93b-3f62b0896b92",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": -43.32,
+                        "rot_y": 39.66,
+                        "rot_z": 0.0,
+                        "pos_x": 0.0,
+                        "pos_y": 0.0,
+                        "pos_z": 400.0,
+                        "duration": 1000,
+                        "fov": 42.52,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Cube face1",
+                    "uuid": "1e3677ff-1c20-4fbd-80c5-9a8a6407192a",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 180.0,
+                        "rot_y": 0.0,
+                        "rot_z": 0.0,
+                        "pos_x": 0.0,
+                        "pos_y": 0.0,
+                        "pos_z": 400.0,
+                        "duration": 1000,
+                        "fov": 42.52,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Cube face2",
+                    "uuid": "aea4c15b-c4f3-42a7-9d29-b0b922ed3f0a",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 180.0,
+                        "rot_y": 90.0,
+                        "rot_z": 0.0,
+                        "pos_x": 0.0,
+                        "pos_y": 0.0,
+                        "pos_z": 400.0,
+                        "duration": 1000,
+                        "fov": 42.52,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Cube face3",
+                    "uuid": "2178d4f5-aa00-4a4e-800d-67e3cca4a8ec",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 0.0,
+                        "rot_y": 0.0,
+                        "rot_z": 0.0,
+                        "pos_x": 0.0,
+                        "pos_y": 0.0,
+                        "pos_z": 400.0,
+                        "duration": 1000,
+                        "fov": 42.52,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Cube face4",
+                    "uuid": "8c32ea67-e0a7-4dde-9426-534d6b3421f2",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 0.0,
+                        "rot_y": -90.0,
+                        "rot_z": 0.0,
+                        "pos_x": 0.0,
+                        "pos_y": 0.0,
+                        "pos_z": 400.0,
+                        "duration": 1000,
+                        "fov": 42.52,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Cube face5",
+                    "uuid": "e4b600c3-eb6b-439e-9b47-efcb9caa6da2",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 90.01,
+                        "rot_y": 0.0,
+                        "rot_z": 0.0,
+                        "pos_x": 0.0,
+                        "pos_y": 0.0,
+                        "pos_z": 400.0,
+                        "duration": 1000,
+                        "fov": 42.52,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Cube face6",
+                    "uuid": "dfcfe5b8-b3d6-4f4f-9111-8fff95d67bb5",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 90.01,
+                        "rot_y": 180.0,
+                        "rot_z": 0.0,
+                        "pos_x": 0.0,
+                        "pos_y": 0.0,
+                        "pos_z": 400.0,
+                        "duration": 1000,
+                        "fov": 42.52,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "----------------------------------",
+                    "uuid": "dc3684b8-3678-48b7-ad95-b1e757193dfa",
+                    "id": "crop_filter",
+                    "versioned_id": "crop_filter",
+                    "settings": {},
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Art reset",
+                    "uuid": "8608694c-e84a-4ba0-876f-fcce1dc5fcc6",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 0.0,
+                        "rot_y": 0.0,
+                        "rot_z": 0.0,
+                        "pos_x": 0.0,
+                        "pos_y": 59.0,
+                        "pos_z": 900.0,
+                        "duration": 1500,
+                        "easing_match": 3,
+                        "fov": 29.04,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Art left",
+                    "uuid": "b23e48cf-4373-4b1f-bf88-d1e9474f5680",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": -0.61,
+                        "rot_y": 41.16,
+                        "rot_z": 0.0,
+                        "pos_x": -496.97,
+                        "pos_y": 53.510000000000005,
+                        "pos_z": 583.27,
+                        "next_move": "",
+                        "duration": 5000,
+                        "easing_match": 3,
+                        "fov": 32.86,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Art right",
+                    "uuid": "df86232e-0a8e-4e2d-8d53-77006be91798",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 0.0,
+                        "rot_y": -41.0,
+                        "rot_z": 0.0,
+                        "pos_x": 501.0,
+                        "pos_y": 71.0,
+                        "pos_z": 614.0,
+                        "duration": 1000,
+                        "fov": 32.86,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Art face1",
+                    "uuid": "fee33df6-e322-4d13-b6e6-06637ff7bfa6",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 0.0,
+                        "rot_y": 60.0,
+                        "rot_z": 0.0,
+                        "pos_x": -418.0,
+                        "pos_y": 0.0,
+                        "pos_z": 241.0,
+                        "duration": 1000,
+                        "easing_match": 3,
+                        "easing_function_match": 2,
+                        "fov": 32.86,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Art back",
+                    "uuid": "d74c96ea-91ea-4d09-b7de-e53973f4652c",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 20.27,
+                        "rot_y": -143.14,
+                        "rot_z": -4.3,
+                        "pos_x": 796.0,
+                        "pos_y": -257.0,
+                        "pos_z": -722.0,
+                        "next_move": "",
+                        "duration": 1000,
+                        "fov": 20.09,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Art backtofront 1.1",
+                    "uuid": "43250967-0b35-4c30-be61-d1cec43457e8",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 25.19,
+                        "rot_y": -116.11,
+                        "rot_z": -12.9,
+                        "pos_x": 870.95,
+                        "pos_y": -104.26,
+                        "pos_z": -152.5,
+                        "next_move": "Art backtofront 1.2",
+                        "duration": 2000,
+                        "easing_match": 0,
+                        "fov": 30.89,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Art backtofront 1.2",
+                    "uuid": "119ca2fd-76eb-491e-9b4f-27d97dd3fb23",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 5.53,
+                        "rot_y": -66.96,
+                        "rot_z": -1.84,
+                        "pos_x": 636.11,
+                        "pos_y": 95.03999999999999,
+                        "pos_z": 396.4,
+                        "next_move": "Art backtofront 1.3",
+                        "duration": 3500,
+                        "easing_match": 0,
+                        "fov": 45.79,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Art backtofront 1.3",
+                    "uuid": "b1fdf6c0-dc8c-41d3-aa53-1d070368949a",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 4.3,
+                        "rot_y": -36.25,
+                        "rot_z": 0.0,
+                        "pos_x": 783.0,
+                        "pos_y": 123.0,
+                        "pos_z": 1220.0,
+                        "next_move": "Art backtofront 1.4",
+                        "duration": 3000,
+                        "easing_match": 0,
+                        "fov": 27.11,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Art backtofront 1.4",
+                    "uuid": "151b7c1c-ba4d-4251-b99f-3da8080ef5f6",
+                    "id": "move_value_filter",
+                    "versioned_id": "move_value_filter",
+                    "settings": {
+                        "move_value_type": 1,
+                        "filter": "CameraSettings",
+                        "rot_x": 0.0,
+                        "rot_y": 0.0,
+                        "rot_z": 0.0,
+                        "pos_x": 2.0,
+                        "pos_y": 61.0,
+                        "pos_z": 898.0,
+                        "duration": 6000,
+                        "easing_match": 2,
+                        "fov": 34.99,
+                        "scale_x": 100.0,
+                        "scale_y": 100.0
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": false,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                }
+            ]
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Cyan Source",
+            "uuid": "eac95795-5046-4e11-a058-fcb48744a888",
+            "id": "color_source",
+            "versioned_id": "color_source_v3",
+            "settings": {
+                "color": 4291940608
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {},
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Face1",
+            "uuid": "0487c26b-e3d3-450c-9f0c-4a78aeba8c11",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 4,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "Red Source",
+                        "source_uuid": "19db5631-e967-466b-b904-845413e73bec",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Video Capture Device",
+                        "source_uuid": "50c56246-dec0-41e5-a5e5-7f1128c5801d",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 2,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 4,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "bounds_rel": {
+                            "x": 3.555555582046509,
+                            "y": 2.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Back",
+                        "source_uuid": "10b6f323-b2c5-478b-bd2b-39099eee77b1",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "OBSBasic.SelectScene": [],
+                "libobs.show_scene_item.1": [],
+                "libobs.hide_scene_item.1": [],
+                "libobs.show_scene_item.4": [],
+                "libobs.hide_scene_item.4": [],
+                "libobs.show_scene_item.3": [],
+                "libobs.hide_scene_item.3": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+            "private_settings": {},
+            "filters": [
+                {
+                    "prev_ver": 536870912,
+                    "name": "cornerpin",
+                    "uuid": "c1f7f945-d697-462b-9de4-c9d0757b63d8",
+                    "id": "shader_filter",
+                    "versioned_id": "shader_filter",
+                    "settings": {
+                        "from_file": false,
+                        "shader_text": "// Corner Pin, Version 0.1, for OBS Shaderfilter\n// Copyright ©️ 2022 by SkeletonBow\n// License: GNU General Public License, version 2\n// Contact info:\n//\t\tTwitter: <https://twitter.com/skeletonbowtv>\n//\t\tTwitch: <https://twitch.tv/skeletonbowtv>\n//\n// Based on:\n//\t\tOriginal work by Inigo Quilez: https://www.iquilezles.org/www/articles/ibilinear/ibilinear.htm\n// \t\t\thttps://www.youtube.com/c/InigoQuilez\n//\t\t\thttps://iquilezles.org/\n//\t\tand the derivative StreamFX Corner Pin effect by Xaymar\n//\t\t\thttps://github.com/Xaymar/obs-StreamFX\n//\t\t\n// Description:\n//\t\tCorner Pin allows you to pin the corners of an image onto the corners of an arbitrarily\n//\t\tangled picture frame, TV screen or other rectangular surface in 3D space in an underlying\n//\t\timage with proper perspective without distortion.\n//\n// TODO:\n//\t\t- Add feature to automatically quantize corners to pixel centers\n//\n// Changelog:\n// 0.1\t- Initial release based on the StreamFX Corner Pin effect, as well as the original work by\n//        Inigo Quilez that it was based upon.\n\nuniform bool Antialias_Edges = true;\n\nuniform float Top_Left_X<\n    string label = \"Top left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Left_Y<\n    string label = \"Top left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Right_X<\n    string label = \"Top right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Top_Right_Y<\n    string label = \"Top right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_X<\n    string label = \"Bottom left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_Y<\n    string label = \"Bottom left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_X<\n    string label = \"Bottom right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_Y<\n    string label = \"Bottom right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\n\n// DEVELOPMENTAL DEBUGGING OPTIONS\n//uniform float AAstrength = 1.0;\n//uniform float AAdist = 1.0;\n//uniform float debug_psmult = 1.0;\n//#define PIXEL_SIZE_MULT 2.0\n\nfloat cross2d(in float2 a, in float2 b)\n{\n\treturn (a.x * b.y) - (a.y * b.x);\n}\n\nfloat2 inverse_bilinear(in float2 p, in float2 a, in float2 b, in float2 c, in float2 d)\n{\n\tfloat2 result = float2(-1., -1.);\n\n\tfloat2 e = b - a;\n\tfloat2 f = d - a;\n\tfloat2 g = a-b+c-d;\n\tfloat2 h = p-a;\n\n\tfloat k2 = cross2d(g, f);\n\tfloat k1 = cross2d(e, f) + cross2d(h, g);\n\tfloat k0 = cross2d(h, e);\n\n\tif (abs(k2) < .001) { // Edges are likely parallel, so this is a linear equation.\n\t\tresult = float2(\n\t\t\t(h.x * k1 + f.x * k0) / (e.x * k1 - g.x * k0),\n\t\t\t-k0 / k1\n\t\t);\n\t} else { // It's a quadratic equation.\n\t\tfloat w = k1 * k1 - 4.0 * k0 * k2;\n\t\tif (w < 0.0) { // Prevent GPUs from going insane.\n\t\t\treturn result;\n\t\t}\n\t\tw = sqrt(w);\n\n\t\tfloat ik2 = 0.5/k2;\n\t\tfloat v = (-k1 - w) * ik2;\n\t\tfloat u = (h.x - f.x * v) / (e.x + g.x * v);\n\n\t\tif (u < 0.0 || u > 1.0 || v < 0.0 || v > 1.0) {\n\t\t\tv = (-k1 + w) * ik2;\n\t\t\tu = (h.x - f.x * v) / (e.x + g.x * v);\n\t\t}\n\n\t\tresult = float2(u, v);\n\t}\n\n\treturn result;\n}\n\n// distance to a line segment\nfloat sdSegment( in float2 p, in float2 a, in float2 b )\n{\n    p -= a; b -= a;\n\treturn length( p-b*saturate(dot(p,b)/dot(b,b)) );\n}\n\n// Anti-alias edges - EXPERIMENTAL - (SkeletonBow)\nfloat aastepEdgeAlpha(in float alpha, in float2 p, in float2 a, in float2 b)\n{\n\t//float ps = 2.0 * (2.0/uv_size.y);  // Original\n//\tfloat ps = debug_psmult * (2.0/uv_size.y);\n\tfloat ps = (2.0/uv_size.y);\n//\tfloat ps = fwidth(p)*2.; // Try using fwidth() - goes haywire on AMD Radeon HD7850 at least, disable for now\n\treturn lerp( alpha, 0.0, 1.0 - smoothstep(0.0,ps,sdSegment(p,a,b)));\n}\n\nfloat4 mainImage( VertData v_in ) : TARGET {\n\tfloat2 p = 2.* v_in.uv - 1.;\n\t\n\tfloat2 Top_Left = float2(Top_Left_X, Top_Left_Y) * .01;\n\tfloat2 Top_Right = float2(Top_Right_X, Top_Right_Y) * .01;\n\tfloat2 Bottom_Left = float2(Bottom_Left_X, Bottom_Left_Y) * .01;\n\tfloat2 Bottom_Right = float2(Bottom_Right_X, Bottom_Right_Y) * .01;\n\t\n\t// Convert from screen coords to potential Quad UV coordinates\n\tfloat2 uv = inverse_bilinear(p, Top_Left, Top_Right, Bottom_Right, Bottom_Left);\n\n\tif (max(abs(uv.x - .5), abs(uv.y - .5)) >= .5) {\n\t\treturn float4(0.0, 0.0, 0.0, 0.0);\n\t}\n\n\tfloat4 texel = image.Sample(textureSampler, uv);\n\n\tif ( Antialias_Edges ) {\n\t\t// Anti-alias edges of texture\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Left, Top_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Right, Bottom_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Right, Bottom_Left);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Left, Top_Left);\n\t}\n\treturn texel;\n}\n",
+                        "Top_Left_X": -66.29012431583901,
+                        "Top_Left_Y": -42.876727909595346,
+                        "Top_Right_X": -57.742385899554364,
+                        "Top_Right_Y": -52.851720021323786,
+                        "Bottom_Left_X": -66.29012431583901,
+                        "Bottom_Left_Y": -3.985182997196432,
+                        "Bottom_Right_X": -57.742385899554364,
+                        "Bottom_Right_Y": -4.912309923594484
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Stroke",
+                    "uuid": "211619ad-7fa9-468d-9a19-b9db38ed15d0",
+                    "id": "obs_stroke_filter",
+                    "versioned_id": "obs_stroke_filter",
+                    "settings": {},
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                }
+            ]
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Face2",
+            "uuid": "5d02b8f2-9d71-465d-a975-d268eb28ba17",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 3,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "Blue Source",
+                        "source_uuid": "6101ff77-3dc7-412c-a471-e09f3eba1c95",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Video Capture Device",
+                        "source_uuid": "50c56246-dec0-41e5-a5e5-7f1128c5801d",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 2,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "bounds_rel": {
+                            "x": 3.555555582046509,
+                            "y": 2.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Back",
+                        "source_uuid": "10b6f323-b2c5-478b-bd2b-39099eee77b1",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "OBSBasic.SelectScene": [],
+                "libobs.show_scene_item.1": [],
+                "libobs.hide_scene_item.1": [],
+                "libobs.show_scene_item.3": [],
+                "libobs.hide_scene_item.3": [],
+                "libobs.show_scene_item.2": [],
+                "libobs.hide_scene_item.2": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+            "private_settings": {},
+            "filters": [
+                {
+                    "prev_ver": 536870912,
+                    "name": "cornerpin",
+                    "uuid": "3667fb82-5bbc-471e-9380-48a8a672be12",
+                    "id": "shader_filter",
+                    "versioned_id": "shader_filter",
+                    "settings": {
+                        "from_file": false,
+                        "shader_text": "// Corner Pin, Version 0.1, for OBS Shaderfilter\n// Copyright ©️ 2022 by SkeletonBow\n// License: GNU General Public License, version 2\n// Contact info:\n//\t\tTwitter: <https://twitter.com/skeletonbowtv>\n//\t\tTwitch: <https://twitch.tv/skeletonbowtv>\n//\n// Based on:\n//\t\tOriginal work by Inigo Quilez: https://www.iquilezles.org/www/articles/ibilinear/ibilinear.htm\n// \t\t\thttps://www.youtube.com/c/InigoQuilez\n//\t\t\thttps://iquilezles.org/\n//\t\tand the derivative StreamFX Corner Pin effect by Xaymar\n//\t\t\thttps://github.com/Xaymar/obs-StreamFX\n//\t\t\n// Description:\n//\t\tCorner Pin allows you to pin the corners of an image onto the corners of an arbitrarily\n//\t\tangled picture frame, TV screen or other rectangular surface in 3D space in an underlying\n//\t\timage with proper perspective without distortion.\n//\n// TODO:\n//\t\t- Add feature to automatically quantize corners to pixel centers\n//\n// Changelog:\n// 0.1\t- Initial release based on the StreamFX Corner Pin effect, as well as the original work by\n//        Inigo Quilez that it was based upon.\n\nuniform bool Antialias_Edges = true;\n\nuniform float Top_Left_X<\n    string label = \"Top left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Left_Y<\n    string label = \"Top left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Right_X<\n    string label = \"Top right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Top_Right_Y<\n    string label = \"Top right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_X<\n    string label = \"Bottom left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_Y<\n    string label = \"Bottom left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_X<\n    string label = \"Bottom right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_Y<\n    string label = \"Bottom right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\n\n// DEVELOPMENTAL DEBUGGING OPTIONS\n//uniform float AAstrength = 1.0;\n//uniform float AAdist = 1.0;\n//uniform float debug_psmult = 1.0;\n//#define PIXEL_SIZE_MULT 2.0\n\nfloat cross2d(in float2 a, in float2 b)\n{\n\treturn (a.x * b.y) - (a.y * b.x);\n}\n\nfloat2 inverse_bilinear(in float2 p, in float2 a, in float2 b, in float2 c, in float2 d)\n{\n\tfloat2 result = float2(-1., -1.);\n\n\tfloat2 e = b - a;\n\tfloat2 f = d - a;\n\tfloat2 g = a-b+c-d;\n\tfloat2 h = p-a;\n\n\tfloat k2 = cross2d(g, f);\n\tfloat k1 = cross2d(e, f) + cross2d(h, g);\n\tfloat k0 = cross2d(h, e);\n\n\tif (abs(k2) < .001) { // Edges are likely parallel, so this is a linear equation.\n\t\tresult = float2(\n\t\t\t(h.x * k1 + f.x * k0) / (e.x * k1 - g.x * k0),\n\t\t\t-k0 / k1\n\t\t);\n\t} else { // It's a quadratic equation.\n\t\tfloat w = k1 * k1 - 4.0 * k0 * k2;\n\t\tif (w < 0.0) { // Prevent GPUs from going insane.\n\t\t\treturn result;\n\t\t}\n\t\tw = sqrt(w);\n\n\t\tfloat ik2 = 0.5/k2;\n\t\tfloat v = (-k1 - w) * ik2;\n\t\tfloat u = (h.x - f.x * v) / (e.x + g.x * v);\n\n\t\tif (u < 0.0 || u > 1.0 || v < 0.0 || v > 1.0) {\n\t\t\tv = (-k1 + w) * ik2;\n\t\t\tu = (h.x - f.x * v) / (e.x + g.x * v);\n\t\t}\n\n\t\tresult = float2(u, v);\n\t}\n\n\treturn result;\n}\n\n// distance to a line segment\nfloat sdSegment( in float2 p, in float2 a, in float2 b )\n{\n    p -= a; b -= a;\n\treturn length( p-b*saturate(dot(p,b)/dot(b,b)) );\n}\n\n// Anti-alias edges - EXPERIMENTAL - (SkeletonBow)\nfloat aastepEdgeAlpha(in float alpha, in float2 p, in float2 a, in float2 b)\n{\n\t//float ps = 2.0 * (2.0/uv_size.y);  // Original\n//\tfloat ps = debug_psmult * (2.0/uv_size.y);\n\tfloat ps = (2.0/uv_size.y);\n//\tfloat ps = fwidth(p)*2.; // Try using fwidth() - goes haywire on AMD Radeon HD7850 at least, disable for now\n\treturn lerp( alpha, 0.0, 1.0 - smoothstep(0.0,ps,sdSegment(p,a,b)));\n}\n\nfloat4 mainImage( VertData v_in ) : TARGET {\n\tfloat2 p = 2.* v_in.uv - 1.;\n\t\n\tfloat2 Top_Left = float2(Top_Left_X, Top_Left_Y) * .01;\n\tfloat2 Top_Right = float2(Top_Right_X, Top_Right_Y) * .01;\n\tfloat2 Bottom_Left = float2(Bottom_Left_X, Bottom_Left_Y) * .01;\n\tfloat2 Bottom_Right = float2(Bottom_Right_X, Bottom_Right_Y) * .01;\n\t\n\t// Convert from screen coords to potential Quad UV coordinates\n\tfloat2 uv = inverse_bilinear(p, Top_Left, Top_Right, Bottom_Right, Bottom_Left);\n\n\tif (max(abs(uv.x - .5), abs(uv.y - .5)) >= .5) {\n\t\treturn float4(0.0, 0.0, 0.0, 0.0);\n\t}\n\n\tfloat4 texel = image.Sample(textureSampler, uv);\n\n\tif ( Antialias_Edges ) {\n\t\t// Anti-alias edges of texture\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Left, Top_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Right, Bottom_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Right, Bottom_Left);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Left, Top_Left);\n\t}\n\treturn texel;\n}\n",
+                        "Top_Left_X": -68.40857424415667,
+                        "Top_Left_Y": 20.105421300638078,
+                        "Top_Right_X": -36.30726987686071,
+                        "Top_Right_Y": 23.74736787569183,
+                        "Bottom_Left_X": -58.42163756702921,
+                        "Bottom_Left_Y": 58.63807438790833,
+                        "Bottom_Right_X": -26.512568891134897,
+                        "Bottom_Right_Y": 68.63305095473932
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Stroke",
+                    "uuid": "dad8a22a-cb52-4fb6-ae46-539550fab29f",
+                    "id": "obs_stroke_filter",
+                    "versioned_id": "obs_stroke_filter",
+                    "settings": {},
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                }
+            ]
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Face3",
+            "uuid": "1e9c7b8f-7697-4056-af46-33a3bd4e5d6f",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 3,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "Green Source",
+                        "source_uuid": "8814964f-6b2f-402f-ab16-00e1ec996869",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Video Capture Device",
+                        "source_uuid": "50c56246-dec0-41e5-a5e5-7f1128c5801d",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 2,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "bounds_rel": {
+                            "x": 3.555555582046509,
+                            "y": 2.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Back",
+                        "source_uuid": "10b6f323-b2c5-478b-bd2b-39099eee77b1",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "OBSBasic.SelectScene": [],
+                "libobs.show_scene_item.1": [],
+                "libobs.hide_scene_item.1": [],
+                "libobs.show_scene_item.3": [],
+                "libobs.hide_scene_item.3": [],
+                "libobs.show_scene_item.2": [],
+                "libobs.hide_scene_item.2": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+            "private_settings": {},
+            "filters": [
+                {
+                    "prev_ver": 536870912,
+                    "name": "cornerpin",
+                    "uuid": "ed1f0a2f-76cd-44a9-af54-217d0d5b2b9b",
+                    "id": "shader_filter",
+                    "versioned_id": "shader_filter",
+                    "settings": {
+                        "from_file": false,
+                        "shader_text": "// Corner Pin, Version 0.1, for OBS Shaderfilter\n// Copyright ©️ 2022 by SkeletonBow\n// License: GNU General Public License, version 2\n// Contact info:\n//\t\tTwitter: <https://twitter.com/skeletonbowtv>\n//\t\tTwitch: <https://twitch.tv/skeletonbowtv>\n//\n// Based on:\n//\t\tOriginal work by Inigo Quilez: https://www.iquilezles.org/www/articles/ibilinear/ibilinear.htm\n// \t\t\thttps://www.youtube.com/c/InigoQuilez\n//\t\t\thttps://iquilezles.org/\n//\t\tand the derivative StreamFX Corner Pin effect by Xaymar\n//\t\t\thttps://github.com/Xaymar/obs-StreamFX\n//\t\t\n// Description:\n//\t\tCorner Pin allows you to pin the corners of an image onto the corners of an arbitrarily\n//\t\tangled picture frame, TV screen or other rectangular surface in 3D space in an underlying\n//\t\timage with proper perspective without distortion.\n//\n// TODO:\n//\t\t- Add feature to automatically quantize corners to pixel centers\n//\n// Changelog:\n// 0.1\t- Initial release based on the StreamFX Corner Pin effect, as well as the original work by\n//        Inigo Quilez that it was based upon.\n\nuniform bool Antialias_Edges = true;\n\nuniform float Top_Left_X<\n    string label = \"Top left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Left_Y<\n    string label = \"Top left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Right_X<\n    string label = \"Top right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Top_Right_Y<\n    string label = \"Top right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_X<\n    string label = \"Bottom left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_Y<\n    string label = \"Bottom left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_X<\n    string label = \"Bottom right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_Y<\n    string label = \"Bottom right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\n\n// DEVELOPMENTAL DEBUGGING OPTIONS\n//uniform float AAstrength = 1.0;\n//uniform float AAdist = 1.0;\n//uniform float debug_psmult = 1.0;\n//#define PIXEL_SIZE_MULT 2.0\n\nfloat cross2d(in float2 a, in float2 b)\n{\n\treturn (a.x * b.y) - (a.y * b.x);\n}\n\nfloat2 inverse_bilinear(in float2 p, in float2 a, in float2 b, in float2 c, in float2 d)\n{\n\tfloat2 result = float2(-1., -1.);\n\n\tfloat2 e = b - a;\n\tfloat2 f = d - a;\n\tfloat2 g = a-b+c-d;\n\tfloat2 h = p-a;\n\n\tfloat k2 = cross2d(g, f);\n\tfloat k1 = cross2d(e, f) + cross2d(h, g);\n\tfloat k0 = cross2d(h, e);\n\n\tif (abs(k2) < .001) { // Edges are likely parallel, so this is a linear equation.\n\t\tresult = float2(\n\t\t\t(h.x * k1 + f.x * k0) / (e.x * k1 - g.x * k0),\n\t\t\t-k0 / k1\n\t\t);\n\t} else { // It's a quadratic equation.\n\t\tfloat w = k1 * k1 - 4.0 * k0 * k2;\n\t\tif (w < 0.0) { // Prevent GPUs from going insane.\n\t\t\treturn result;\n\t\t}\n\t\tw = sqrt(w);\n\n\t\tfloat ik2 = 0.5/k2;\n\t\tfloat v = (-k1 - w) * ik2;\n\t\tfloat u = (h.x - f.x * v) / (e.x + g.x * v);\n\n\t\tif (u < 0.0 || u > 1.0 || v < 0.0 || v > 1.0) {\n\t\t\tv = (-k1 + w) * ik2;\n\t\t\tu = (h.x - f.x * v) / (e.x + g.x * v);\n\t\t}\n\n\t\tresult = float2(u, v);\n\t}\n\n\treturn result;\n}\n\n// distance to a line segment\nfloat sdSegment( in float2 p, in float2 a, in float2 b )\n{\n    p -= a; b -= a;\n\treturn length( p-b*saturate(dot(p,b)/dot(b,b)) );\n}\n\n// Anti-alias edges - EXPERIMENTAL - (SkeletonBow)\nfloat aastepEdgeAlpha(in float alpha, in float2 p, in float2 a, in float2 b)\n{\n\t//float ps = 2.0 * (2.0/uv_size.y);  // Original\n//\tfloat ps = debug_psmult * (2.0/uv_size.y);\n\tfloat ps = (2.0/uv_size.y);\n//\tfloat ps = fwidth(p)*2.; // Try using fwidth() - goes haywire on AMD Radeon HD7850 at least, disable for now\n\treturn lerp( alpha, 0.0, 1.0 - smoothstep(0.0,ps,sdSegment(p,a,b)));\n}\n\nfloat4 mainImage( VertData v_in ) : TARGET {\n\tfloat2 p = 2.* v_in.uv - 1.;\n\t\n\tfloat2 Top_Left = float2(Top_Left_X, Top_Left_Y) * .01;\n\tfloat2 Top_Right = float2(Top_Right_X, Top_Right_Y) * .01;\n\tfloat2 Bottom_Left = float2(Bottom_Left_X, Bottom_Left_Y) * .01;\n\tfloat2 Bottom_Right = float2(Bottom_Right_X, Bottom_Right_Y) * .01;\n\t\n\t// Convert from screen coords to potential Quad UV coordinates\n\tfloat2 uv = inverse_bilinear(p, Top_Left, Top_Right, Bottom_Right, Bottom_Left);\n\n\tif (max(abs(uv.x - .5), abs(uv.y - .5)) >= .5) {\n\t\treturn float4(0.0, 0.0, 0.0, 0.0);\n\t}\n\n\tfloat4 texel = image.Sample(textureSampler, uv);\n\n\tif ( Antialias_Edges ) {\n\t\t// Anti-alias edges of texture\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Left, Top_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Right, Bottom_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Right, Bottom_Left);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Left, Top_Left);\n\t}\n\treturn texel;\n}\n",
+                        "Top_Left_X": -43.63771891977494,
+                        "Top_Left_Y": -56.81940295013288,
+                        "Top_Right_X": 7.2071124022080655,
+                        "Top_Right_Y": -60.449066258843985,
+                        "Bottom_Left_X": -43.63771891977494,
+                        "Bottom_Left_Y": -5.2810867243684525,
+                        "Bottom_Right_X": 7.2071124022080655,
+                        "Bottom_Right_Y": -5.618446248022453
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Stroke",
+                    "uuid": "89107d6b-cd95-4ead-9b4f-b39041b9e0de",
+                    "id": "obs_stroke_filter",
+                    "versioned_id": "obs_stroke_filter",
+                    "settings": {},
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                }
+            ]
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Face4",
+            "uuid": "d3ea82c8-4508-4f2e-9776-0d7642f0cb76",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 3,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "Yellow Source",
+                        "source_uuid": "082efd79-e7ce-4944-9b77-5143e23c4049",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Video Capture Device",
+                        "source_uuid": "50c56246-dec0-41e5-a5e5-7f1128c5801d",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 2,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "bounds_rel": {
+                            "x": 3.555555582046509,
+                            "y": 2.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Back",
+                        "source_uuid": "10b6f323-b2c5-478b-bd2b-39099eee77b1",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "OBSBasic.SelectScene": [],
+                "libobs.show_scene_item.1": [],
+                "libobs.hide_scene_item.1": [],
+                "libobs.show_scene_item.3": [],
+                "libobs.hide_scene_item.3": [],
+                "libobs.show_scene_item.2": [],
+                "libobs.hide_scene_item.2": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+            "private_settings": {},
+            "filters": [
+                {
+                    "prev_ver": 536870912,
+                    "name": "cornerpin",
+                    "uuid": "5d852ba7-d7f9-4103-b36c-acc78b9ff85b",
+                    "id": "shader_filter",
+                    "versioned_id": "shader_filter",
+                    "settings": {
+                        "from_file": false,
+                        "shader_text": "// Corner Pin, Version 0.1, for OBS Shaderfilter\n// Copyright ©️ 2022 by SkeletonBow\n// License: GNU General Public License, version 2\n// Contact info:\n//\t\tTwitter: <https://twitter.com/skeletonbowtv>\n//\t\tTwitch: <https://twitch.tv/skeletonbowtv>\n//\n// Based on:\n//\t\tOriginal work by Inigo Quilez: https://www.iquilezles.org/www/articles/ibilinear/ibilinear.htm\n// \t\t\thttps://www.youtube.com/c/InigoQuilez\n//\t\t\thttps://iquilezles.org/\n//\t\tand the derivative StreamFX Corner Pin effect by Xaymar\n//\t\t\thttps://github.com/Xaymar/obs-StreamFX\n//\t\t\n// Description:\n//\t\tCorner Pin allows you to pin the corners of an image onto the corners of an arbitrarily\n//\t\tangled picture frame, TV screen or other rectangular surface in 3D space in an underlying\n//\t\timage with proper perspective without distortion.\n//\n// TODO:\n//\t\t- Add feature to automatically quantize corners to pixel centers\n//\n// Changelog:\n// 0.1\t- Initial release based on the StreamFX Corner Pin effect, as well as the original work by\n//        Inigo Quilez that it was based upon.\n\nuniform bool Antialias_Edges = true;\n\nuniform float Top_Left_X<\n    string label = \"Top left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Left_Y<\n    string label = \"Top left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Right_X<\n    string label = \"Top right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Top_Right_Y<\n    string label = \"Top right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_X<\n    string label = \"Bottom left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_Y<\n    string label = \"Bottom left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_X<\n    string label = \"Bottom right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_Y<\n    string label = \"Bottom right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\n\n// DEVELOPMENTAL DEBUGGING OPTIONS\n//uniform float AAstrength = 1.0;\n//uniform float AAdist = 1.0;\n//uniform float debug_psmult = 1.0;\n//#define PIXEL_SIZE_MULT 2.0\n\nfloat cross2d(in float2 a, in float2 b)\n{\n\treturn (a.x * b.y) - (a.y * b.x);\n}\n\nfloat2 inverse_bilinear(in float2 p, in float2 a, in float2 b, in float2 c, in float2 d)\n{\n\tfloat2 result = float2(-1., -1.);\n\n\tfloat2 e = b - a;\n\tfloat2 f = d - a;\n\tfloat2 g = a-b+c-d;\n\tfloat2 h = p-a;\n\n\tfloat k2 = cross2d(g, f);\n\tfloat k1 = cross2d(e, f) + cross2d(h, g);\n\tfloat k0 = cross2d(h, e);\n\n\tif (abs(k2) < .001) { // Edges are likely parallel, so this is a linear equation.\n\t\tresult = float2(\n\t\t\t(h.x * k1 + f.x * k0) / (e.x * k1 - g.x * k0),\n\t\t\t-k0 / k1\n\t\t);\n\t} else { // It's a quadratic equation.\n\t\tfloat w = k1 * k1 - 4.0 * k0 * k2;\n\t\tif (w < 0.0) { // Prevent GPUs from going insane.\n\t\t\treturn result;\n\t\t}\n\t\tw = sqrt(w);\n\n\t\tfloat ik2 = 0.5/k2;\n\t\tfloat v = (-k1 - w) * ik2;\n\t\tfloat u = (h.x - f.x * v) / (e.x + g.x * v);\n\n\t\tif (u < 0.0 || u > 1.0 || v < 0.0 || v > 1.0) {\n\t\t\tv = (-k1 + w) * ik2;\n\t\t\tu = (h.x - f.x * v) / (e.x + g.x * v);\n\t\t}\n\n\t\tresult = float2(u, v);\n\t}\n\n\treturn result;\n}\n\n// distance to a line segment\nfloat sdSegment( in float2 p, in float2 a, in float2 b )\n{\n    p -= a; b -= a;\n\treturn length( p-b*saturate(dot(p,b)/dot(b,b)) );\n}\n\n// Anti-alias edges - EXPERIMENTAL - (SkeletonBow)\nfloat aastepEdgeAlpha(in float alpha, in float2 p, in float2 a, in float2 b)\n{\n\t//float ps = 2.0 * (2.0/uv_size.y);  // Original\n//\tfloat ps = debug_psmult * (2.0/uv_size.y);\n\tfloat ps = (2.0/uv_size.y);\n//\tfloat ps = fwidth(p)*2.; // Try using fwidth() - goes haywire on AMD Radeon HD7850 at least, disable for now\n\treturn lerp( alpha, 0.0, 1.0 - smoothstep(0.0,ps,sdSegment(p,a,b)));\n}\n\nfloat4 mainImage( VertData v_in ) : TARGET {\n\tfloat2 p = 2.* v_in.uv - 1.;\n\t\n\tfloat2 Top_Left = float2(Top_Left_X, Top_Left_Y) * .01;\n\tfloat2 Top_Right = float2(Top_Right_X, Top_Right_Y) * .01;\n\tfloat2 Bottom_Left = float2(Bottom_Left_X, Bottom_Left_Y) * .01;\n\tfloat2 Bottom_Right = float2(Bottom_Right_X, Bottom_Right_Y) * .01;\n\t\n\t// Convert from screen coords to potential Quad UV coordinates\n\tfloat2 uv = inverse_bilinear(p, Top_Left, Top_Right, Bottom_Right, Bottom_Left);\n\n\tif (max(abs(uv.x - .5), abs(uv.y - .5)) >= .5) {\n\t\treturn float4(0.0, 0.0, 0.0, 0.0);\n\t}\n\n\tfloat4 texel = image.Sample(textureSampler, uv);\n\n\tif ( Antialias_Edges ) {\n\t\t// Anti-alias edges of texture\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Left, Top_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Right, Bottom_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Right, Bottom_Left);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Left, Top_Left);\n\t}\n\treturn texel;\n}\n",
+                        "Top_Left_X": -7.266377169999546,
+                        "Top_Left_Y": 24.60592029848857,
+                        "Top_Right_X": 45.4552757905331,
+                        "Top_Right_Y": 23.0740282212785,
+                        "Bottom_Left_X": -9.500318962483135,
+                        "Bottom_Left_Y": 70.06911179889758,
+                        "Bottom_Right_X": 39.7328932789817,
+                        "Bottom_Right_Y": 66.00617401084286
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Stroke",
+                    "uuid": "f6dbc4b7-9822-436f-a72c-cf0185819b96",
+                    "id": "obs_stroke_filter",
+                    "versioned_id": "obs_stroke_filter",
+                    "settings": {},
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                }
+            ]
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Face5",
+            "uuid": "75867d74-4bd4-4645-8a5e-42dc8216afc7",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 3,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "Purple Source",
+                        "source_uuid": "1733fb5f-83fa-42d9-9f0d-8f4754ffeef7",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Video Capture Device",
+                        "source_uuid": "50c56246-dec0-41e5-a5e5-7f1128c5801d",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 2,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "bounds_rel": {
+                            "x": 3.555555582046509,
+                            "y": 2.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Back",
+                        "source_uuid": "10b6f323-b2c5-478b-bd2b-39099eee77b1",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "OBSBasic.SelectScene": [],
+                "libobs.show_scene_item.1": [],
+                "libobs.hide_scene_item.1": [],
+                "libobs.show_scene_item.3": [],
+                "libobs.hide_scene_item.3": [],
+                "libobs.show_scene_item.2": [],
+                "libobs.hide_scene_item.2": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+            "private_settings": {},
+            "filters": [
+                {
+                    "prev_ver": 536870912,
+                    "name": "cornerpin",
+                    "uuid": "e7ea28fa-3843-4432-8164-2c2bfa091746",
+                    "id": "shader_filter",
+                    "versioned_id": "shader_filter",
+                    "settings": {
+                        "from_file": false,
+                        "shader_text": "// Corner Pin, Version 0.1, for OBS Shaderfilter\n// Copyright ©️ 2022 by SkeletonBow\n// License: GNU General Public License, version 2\n// Contact info:\n//\t\tTwitter: <https://twitter.com/skeletonbowtv>\n//\t\tTwitch: <https://twitch.tv/skeletonbowtv>\n//\n// Based on:\n//\t\tOriginal work by Inigo Quilez: https://www.iquilezles.org/www/articles/ibilinear/ibilinear.htm\n// \t\t\thttps://www.youtube.com/c/InigoQuilez\n//\t\t\thttps://iquilezles.org/\n//\t\tand the derivative StreamFX Corner Pin effect by Xaymar\n//\t\t\thttps://github.com/Xaymar/obs-StreamFX\n//\t\t\n// Description:\n//\t\tCorner Pin allows you to pin the corners of an image onto the corners of an arbitrarily\n//\t\tangled picture frame, TV screen or other rectangular surface in 3D space in an underlying\n//\t\timage with proper perspective without distortion.\n//\n// TODO:\n//\t\t- Add feature to automatically quantize corners to pixel centers\n//\n// Changelog:\n// 0.1\t- Initial release based on the StreamFX Corner Pin effect, as well as the original work by\n//        Inigo Quilez that it was based upon.\n\nuniform bool Antialias_Edges = true;\n\nuniform float Top_Left_X<\n    string label = \"Top left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Left_Y<\n    string label = \"Top left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Right_X<\n    string label = \"Top right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Top_Right_Y<\n    string label = \"Top right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_X<\n    string label = \"Bottom left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_Y<\n    string label = \"Bottom left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_X<\n    string label = \"Bottom right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_Y<\n    string label = \"Bottom right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\n\n// DEVELOPMENTAL DEBUGGING OPTIONS\n//uniform float AAstrength = 1.0;\n//uniform float AAdist = 1.0;\n//uniform float debug_psmult = 1.0;\n//#define PIXEL_SIZE_MULT 2.0\n\nfloat cross2d(in float2 a, in float2 b)\n{\n\treturn (a.x * b.y) - (a.y * b.x);\n}\n\nfloat2 inverse_bilinear(in float2 p, in float2 a, in float2 b, in float2 c, in float2 d)\n{\n\tfloat2 result = float2(-1., -1.);\n\n\tfloat2 e = b - a;\n\tfloat2 f = d - a;\n\tfloat2 g = a-b+c-d;\n\tfloat2 h = p-a;\n\n\tfloat k2 = cross2d(g, f);\n\tfloat k1 = cross2d(e, f) + cross2d(h, g);\n\tfloat k0 = cross2d(h, e);\n\n\tif (abs(k2) < .001) { // Edges are likely parallel, so this is a linear equation.\n\t\tresult = float2(\n\t\t\t(h.x * k1 + f.x * k0) / (e.x * k1 - g.x * k0),\n\t\t\t-k0 / k1\n\t\t);\n\t} else { // It's a quadratic equation.\n\t\tfloat w = k1 * k1 - 4.0 * k0 * k2;\n\t\tif (w < 0.0) { // Prevent GPUs from going insane.\n\t\t\treturn result;\n\t\t}\n\t\tw = sqrt(w);\n\n\t\tfloat ik2 = 0.5/k2;\n\t\tfloat v = (-k1 - w) * ik2;\n\t\tfloat u = (h.x - f.x * v) / (e.x + g.x * v);\n\n\t\tif (u < 0.0 || u > 1.0 || v < 0.0 || v > 1.0) {\n\t\t\tv = (-k1 + w) * ik2;\n\t\t\tu = (h.x - f.x * v) / (e.x + g.x * v);\n\t\t}\n\n\t\tresult = float2(u, v);\n\t}\n\n\treturn result;\n}\n\n// distance to a line segment\nfloat sdSegment( in float2 p, in float2 a, in float2 b )\n{\n    p -= a; b -= a;\n\treturn length( p-b*saturate(dot(p,b)/dot(b,b)) );\n}\n\n// Anti-alias edges - EXPERIMENTAL - (SkeletonBow)\nfloat aastepEdgeAlpha(in float alpha, in float2 p, in float2 a, in float2 b)\n{\n\t//float ps = 2.0 * (2.0/uv_size.y);  // Original\n//\tfloat ps = debug_psmult * (2.0/uv_size.y);\n\tfloat ps = (2.0/uv_size.y);\n//\tfloat ps = fwidth(p)*2.; // Try using fwidth() - goes haywire on AMD Radeon HD7850 at least, disable for now\n\treturn lerp( alpha, 0.0, 1.0 - smoothstep(0.0,ps,sdSegment(p,a,b)));\n}\n\nfloat4 mainImage( VertData v_in ) : TARGET {\n\tfloat2 p = 2.* v_in.uv - 1.;\n\t\n\tfloat2 Top_Left = float2(Top_Left_X, Top_Left_Y) * .01;\n\tfloat2 Top_Right = float2(Top_Right_X, Top_Right_Y) * .01;\n\tfloat2 Bottom_Left = float2(Bottom_Left_X, Bottom_Left_Y) * .01;\n\tfloat2 Bottom_Right = float2(Bottom_Right_X, Bottom_Right_Y) * .01;\n\t\n\t// Convert from screen coords to potential Quad UV coordinates\n\tfloat2 uv = inverse_bilinear(p, Top_Left, Top_Right, Bottom_Right, Bottom_Left);\n\n\tif (max(abs(uv.x - .5), abs(uv.y - .5)) >= .5) {\n\t\treturn float4(0.0, 0.0, 0.0, 0.0);\n\t}\n\n\tfloat4 texel = image.Sample(textureSampler, uv);\n\n\tif ( Antialias_Edges ) {\n\t\t// Anti-alias edges of texture\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Left, Top_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Right, Bottom_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Right, Bottom_Left);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Left, Top_Left);\n\t}\n\treturn texel;\n}\n",
+                        "Top_Left_X": 30.076029845073855,
+                        "Top_Left_Y": -58.78825024660155,
+                        "Top_Right_X": 62.278007747289934,
+                        "Top_Right_Y": -50.00554078690257,
+                        "Bottom_Left_X": 30.076029845073855,
+                        "Bottom_Left_Y": -5.4640814898856975,
+                        "Bottom_Right_X": 62.278007747289934,
+                        "Bottom_Right_Y": -4.647771428121963
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Stroke",
+                    "uuid": "2501e4cd-48e4-425c-bcb1-ca79fb8c0eac",
+                    "id": "obs_stroke_filter",
+                    "versioned_id": "obs_stroke_filter",
+                    "settings": {},
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                }
+            ]
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Face6",
+            "uuid": "20c5eef5-d755-4790-9413-18fcc02fbc02",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 3,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "Cyan Source",
+                        "source_uuid": "eac95795-5046-4e11-a058-fcb48744a888",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Video Capture Device",
+                        "source_uuid": "50c56246-dec0-41e5-a5e5-7f1128c5801d",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 2,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "bounds_rel": {
+                            "x": 3.555555582046509,
+                            "y": 2.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Back",
+                        "source_uuid": "10b6f323-b2c5-478b-bd2b-39099eee77b1",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "OBSBasic.SelectScene": [],
+                "libobs.show_scene_item.1": [],
+                "libobs.hide_scene_item.1": [],
+                "libobs.show_scene_item.3": [],
+                "libobs.hide_scene_item.3": [],
+                "libobs.show_scene_item.2": [],
+                "libobs.hide_scene_item.2": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+            "private_settings": {},
+            "filters": [
+                {
+                    "prev_ver": 536870912,
+                    "name": "cornerpin",
+                    "uuid": "2c183219-c9c7-4fac-b243-464e998c7524",
+                    "id": "shader_filter",
+                    "versioned_id": "shader_filter",
+                    "settings": {
+                        "from_file": false,
+                        "shader_text": "// Corner Pin, Version 0.1, for OBS Shaderfilter\n// Copyright ©️ 2022 by SkeletonBow\n// License: GNU General Public License, version 2\n// Contact info:\n//\t\tTwitter: <https://twitter.com/skeletonbowtv>\n//\t\tTwitch: <https://twitch.tv/skeletonbowtv>\n//\n// Based on:\n//\t\tOriginal work by Inigo Quilez: https://www.iquilezles.org/www/articles/ibilinear/ibilinear.htm\n// \t\t\thttps://www.youtube.com/c/InigoQuilez\n//\t\t\thttps://iquilezles.org/\n//\t\tand the derivative StreamFX Corner Pin effect by Xaymar\n//\t\t\thttps://github.com/Xaymar/obs-StreamFX\n//\t\t\n// Description:\n//\t\tCorner Pin allows you to pin the corners of an image onto the corners of an arbitrarily\n//\t\tangled picture frame, TV screen or other rectangular surface in 3D space in an underlying\n//\t\timage with proper perspective without distortion.\n//\n// TODO:\n//\t\t- Add feature to automatically quantize corners to pixel centers\n//\n// Changelog:\n// 0.1\t- Initial release based on the StreamFX Corner Pin effect, as well as the original work by\n//        Inigo Quilez that it was based upon.\n\nuniform bool Antialias_Edges = true;\n\nuniform float Top_Left_X<\n    string label = \"Top left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Left_Y<\n    string label = \"Top left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Top_Right_X<\n    string label = \"Top right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Top_Right_Y<\n    string label = \"Top right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_X<\n    string label = \"Bottom left x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = -100.;\nuniform float Bottom_Left_Y<\n    string label = \"Bottom left y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_X<\n    string label = \"Bottom right x\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\nuniform float Bottom_Right_Y<\n    string label = \"Bottom right y\";\n    string widget_type = \"slider\";\n    float minimum = -100.0;\n    float maximum = 100.0;\n    float step = 0.1;\n> = 100.;\n\n// DEVELOPMENTAL DEBUGGING OPTIONS\n//uniform float AAstrength = 1.0;\n//uniform float AAdist = 1.0;\n//uniform float debug_psmult = 1.0;\n//#define PIXEL_SIZE_MULT 2.0\n\nfloat cross2d(in float2 a, in float2 b)\n{\n\treturn (a.x * b.y) - (a.y * b.x);\n}\n\nfloat2 inverse_bilinear(in float2 p, in float2 a, in float2 b, in float2 c, in float2 d)\n{\n\tfloat2 result = float2(-1., -1.);\n\n\tfloat2 e = b - a;\n\tfloat2 f = d - a;\n\tfloat2 g = a-b+c-d;\n\tfloat2 h = p-a;\n\n\tfloat k2 = cross2d(g, f);\n\tfloat k1 = cross2d(e, f) + cross2d(h, g);\n\tfloat k0 = cross2d(h, e);\n\n\tif (abs(k2) < .001) { // Edges are likely parallel, so this is a linear equation.\n\t\tresult = float2(\n\t\t\t(h.x * k1 + f.x * k0) / (e.x * k1 - g.x * k0),\n\t\t\t-k0 / k1\n\t\t);\n\t} else { // It's a quadratic equation.\n\t\tfloat w = k1 * k1 - 4.0 * k0 * k2;\n\t\tif (w < 0.0) { // Prevent GPUs from going insane.\n\t\t\treturn result;\n\t\t}\n\t\tw = sqrt(w);\n\n\t\tfloat ik2 = 0.5/k2;\n\t\tfloat v = (-k1 - w) * ik2;\n\t\tfloat u = (h.x - f.x * v) / (e.x + g.x * v);\n\n\t\tif (u < 0.0 || u > 1.0 || v < 0.0 || v > 1.0) {\n\t\t\tv = (-k1 + w) * ik2;\n\t\t\tu = (h.x - f.x * v) / (e.x + g.x * v);\n\t\t}\n\n\t\tresult = float2(u, v);\n\t}\n\n\treturn result;\n}\n\n// distance to a line segment\nfloat sdSegment( in float2 p, in float2 a, in float2 b )\n{\n    p -= a; b -= a;\n\treturn length( p-b*saturate(dot(p,b)/dot(b,b)) );\n}\n\n// Anti-alias edges - EXPERIMENTAL - (SkeletonBow)\nfloat aastepEdgeAlpha(in float alpha, in float2 p, in float2 a, in float2 b)\n{\n\t//float ps = 2.0 * (2.0/uv_size.y);  // Original\n//\tfloat ps = debug_psmult * (2.0/uv_size.y);\n\tfloat ps = (2.0/uv_size.y);\n//\tfloat ps = fwidth(p)*2.; // Try using fwidth() - goes haywire on AMD Radeon HD7850 at least, disable for now\n\treturn lerp( alpha, 0.0, 1.0 - smoothstep(0.0,ps,sdSegment(p,a,b)));\n}\n\nfloat4 mainImage( VertData v_in ) : TARGET {\n\tfloat2 p = 2.* v_in.uv - 1.;\n\t\n\tfloat2 Top_Left = float2(Top_Left_X, Top_Left_Y) * .01;\n\tfloat2 Top_Right = float2(Top_Right_X, Top_Right_Y) * .01;\n\tfloat2 Bottom_Left = float2(Bottom_Left_X, Bottom_Left_Y) * .01;\n\tfloat2 Bottom_Right = float2(Bottom_Right_X, Bottom_Right_Y) * .01;\n\t\n\t// Convert from screen coords to potential Quad UV coordinates\n\tfloat2 uv = inverse_bilinear(p, Top_Left, Top_Right, Bottom_Right, Bottom_Left);\n\n\tif (max(abs(uv.x - .5), abs(uv.y - .5)) >= .5) {\n\t\treturn float4(0.0, 0.0, 0.0, 0.0);\n\t}\n\n\tfloat4 texel = image.Sample(textureSampler, uv);\n\n\tif ( Antialias_Edges ) {\n\t\t// Anti-alias edges of texture\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Left, Top_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Top_Right, Bottom_Right);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Right, Bottom_Left);\n\t\ttexel.a = aastepEdgeAlpha(texel.a, p, Bottom_Left, Top_Left);\n\t}\n\treturn texel;\n}\n",
+                        "Top_Left_X": 62.96269817209627,
+                        "Top_Left_Y": 21.055900112782336,
+                        "Top_Right_X": 70.63026790257058,
+                        "Top_Right_Y": 17.02668261427957,
+                        "Bottom_Left_X": 50.6002863306346,
+                        "Bottom_Left_Y": 62.52222581230106,
+                        "Bottom_Right_X": 60.36219841520926,
+                        "Bottom_Right_Y": 50.88160910588822
+                    },
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                },
+                {
+                    "prev_ver": 536870912,
+                    "name": "Stroke",
+                    "uuid": "6a71fec2-e65e-4e80-a2b9-4a680ae2540e",
+                    "id": "obs_stroke_filter",
+                    "versioned_id": "obs_stroke_filter",
+                    "settings": {},
+                    "mixers": 0,
+                    "sync": 0,
+                    "flags": 0,
+                    "volume": 1.0,
+                    "balance": 0.5,
+                    "enabled": true,
+                    "muted": false,
+                    "push-to-mute": false,
+                    "push-to-mute-delay": 0,
+                    "push-to-talk": false,
+                    "push-to-talk-delay": 0,
+                    "hotkeys": {},
+                    "deinterlace_mode": 0,
+                    "deinterlace_field_order": 0,
+                    "monitoring_type": 0,
+                    "private_settings": {}
+                }
+            ]
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Green Source",
+            "uuid": "8814964f-6b2f-402f-ab16-00e1ec996869",
+            "id": "color_source",
+            "versioned_id": "color_source_v3",
+            "settings": {
+                "color": 4278243584
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {},
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Purple Source",
+            "uuid": "1733fb5f-83fa-42d9-9f0d-8f4754ffeef7",
+            "id": "color_source",
+            "versioned_id": "color_source_v3",
+            "settings": {
+                "color": 4291887313
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {},
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Red Source",
+            "uuid": "19db5631-e967-466b-b904-845413e73bec",
+            "id": "color_source",
+            "versioned_id": "color_source_v3",
+            "settings": {
+                "color": 4278190289
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {},
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Render",
+            "uuid": "aa226b7d-d3b5-4e89-b8c8-717bbfc2cc4d",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 8,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "Face1",
+                        "source_uuid": "0487c26b-e3d3-450c-9f0c-4a78aeba8c11",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Face6",
+                        "source_uuid": "20c5eef5-d755-4790-9413-18fcc02fbc02",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 7,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Face2",
+                        "source_uuid": "5d02b8f2-9d71-465d-a975-d268eb28ba17",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Face5",
+                        "source_uuid": "75867d74-4bd4-4645-8a5e-42dc8216afc7",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 6,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Face3",
+                        "source_uuid": "1e9c7b8f-7697-4056-af46-33a3bd4e5d6f",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 4,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "Face4",
+                        "source_uuid": "d3ea82c8-4508-4f2e-9776-0d7642f0cb76",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 5,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {}
+                    },
+                    {
+                        "name": "CameraRender",
+                        "source_uuid": "dd4476e5-90f3-41c9-892b-d66b1a1438e8",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "scale_ref": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "pos_rel": {
+                            "x": -1.7777777910232544,
+                            "y": -1.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "scale_rel": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "bounds": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "bounds_rel": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "show_transition": {
+                            "duration": 0
+                        },
+                        "hide_transition": {
+                            "duration": 0
+                        },
+                        "private_settings": {
+                            "color": "",
+                            "color-preset": 3
+                        }
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "OBSBasic.SelectScene": [],
+                "libobs.show_scene_item.2": [],
+                "libobs.hide_scene_item.2": [],
+                "libobs.show_scene_item.7": [],
+                "libobs.hide_scene_item.7": [],
+                "libobs.show_scene_item.3": [],
+                "libobs.hide_scene_item.3": [],
+                "libobs.show_scene_item.6": [],
+                "libobs.hide_scene_item.6": [],
+                "libobs.show_scene_item.4": [],
+                "libobs.hide_scene_item.4": [],
+                "libobs.show_scene_item.5": [],
+                "libobs.hide_scene_item.5": [],
+                "libobs.show_scene_item.1": [],
+                "libobs.hide_scene_item.1": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Video Capture Device",
+            "uuid": "50c56246-dec0-41e5-a5e5-7f1128c5801d",
+            "id": "dshow_input",
+            "versioned_id": "dshow_input",
+            "settings": {
+                "video_device_id": "Elgato Facecam Pro:\\\\?\\usb#22vid_0fd9&pid_0079&mi_00#227&210f04d6&0&0000#22{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+                "last_video_device_id": "Elgato Facecam Pro:\\\\?\\usb#22vid_0fd9&pid_0079&mi_00#227&210f04d6&0&0000#22{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+                "active": false
+            },
+            "mixers": 255,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {
+                "libobs.mute": [],
+                "libobs.unmute": [],
+                "libobs.push-to-mute": [],
+                "libobs.push-to-talk": []
+            },
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {}
+        },
+        {
+            "prev_ver": 536870912,
+            "name": "Yellow Source",
+            "uuid": "082efd79-e7ce-4944-9b77-5143e23c4049",
+            "id": "color_source",
+            "versioned_id": "color_source_v3",
+            "settings": {
+                "color": 4278243793
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "push-to-mute": false,
+            "push-to-mute-delay": 0,
+            "push-to-talk": false,
+            "push-to-talk-delay": 0,
+            "hotkeys": {},
+            "deinterlace_mode": 0,
+            "deinterlace_field_order": 0,
+            "monitoring_type": 0,
+            "private_settings": {}
+        }
+    ]
+}
